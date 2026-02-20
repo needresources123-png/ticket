@@ -1,19 +1,20 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="UTF-8">
-<script>
-const params = new URLSearchParams(window.location.search);
-const r = params.get("r");
+  <meta charset="UTF-8">
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const r = params.get("r");
 
-if (r) {
-  window.location.replace(
-    "https://script.google.com/macros/s/AKfycbzRGr_hIfHxmM8WWlTXZyZ1W1tiviLf-XWTwSYEscvULduy_o9PumREwzYdFgBB--hv3A/exec?r=" + r
-  );
-} else {
-  document.body.innerHTML = "Invalid link";
-}
-</script>
+    if (r) {
+      // redirect to Apps Script
+      window.location.replace(
+        "https://script.google.com/macros/s/AKfycbzRGr_hIfHxmM8WWlTXZyZ1W1tiviLf-XWTwSYEscvULduy_o9PumREwzYdFgBB--hv3A/exec?r=" + r
+      );
+    } else {
+      document.write("Invalid link");
+    }
+  </script>
 </head>
 <body></body>
 </html>
